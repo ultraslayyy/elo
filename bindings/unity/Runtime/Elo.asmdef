@@ -1,0 +1,9 @@
+{
+  "name": "Ultra.Elo",
+  "rootNamespace": "Ultra.Elo",
+  "references": [],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "autoReferenced": true
+}

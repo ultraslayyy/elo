@@ -1,0 +1,10 @@
+{
+  "name": "com.ultra.elo",
+  "version": "1.0.0",
+  "displayName": "Ultra Elo",
+  "description": "A native Glicko-2 rating system for Unity.",
+  "unity": "2022.3",
+  "author": {
+    "name": "ultraslayyy"
+  }
+}
