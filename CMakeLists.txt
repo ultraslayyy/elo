@@ -11,7 +11,7 @@ target_compile_definitions(elo PRIVATE ELO_BUILD ELO_LIBRARY)
 if(MSVC)
     set(CMAKE_MSVC_RUNTIME_LIBRARY "MultiThreaded$<$<CONFIG:Debug>:Debug>")
 else()
-    target_link_options(elo PRIVATE -static -static-libgcc)
+    target_link_options(elo PRIVATE -static-libgcc)
 endif()
 
 add_executable(elo_test src/elo.c tests/test.c)
