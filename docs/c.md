@@ -19,27 +19,27 @@ The public-facing files have—in my opinion—adequate documentation in it of i
 <details>
 <summary>Example usage of <code>calculate_elo</code></summary>
 
-```c
-#include <elo/elo.h>
-
-int example() {
-    elo_t alice = elo_default();
-    elo_t bob   = elo_default();
-
-    // Alice wins, exactly 24 hours since either has played
-    calculate_elo(&alice, &bob, ELO_P1_WIN, 1.0, 1.0);
-    
-    // alice.rating: 600 -> 625.76 (2 d.p.)
-    // bob.rating:   600 -> 574.24 (2 d.p.)
-    // Alice increasing as much as bob decreased is a coincidence due to them both have identical rd and volatility
-}
-```
+> ```c
+> #include <elo/elo.h>
+> 
+> int example() {
+>     elo_t alice = elo_default();
+>     elo_t bob   = elo_default();
+> 
+>     // Alice wins, exactly 24 hours since either has played
+>     calculate_elo(&alice, &bob, ELO_P1_WIN, 1.0, 1.0);
+> 
+>     // alice.rating: 600 -> 625.76 (2 d.p.)
+>     // bob.rating:   600 -> 574.24 (2 d.p.)
+>     // Alice increasing as much as bob decreased is a coincidence due to them both have identical rd and volatility
+> }
+> ```
 
 </details>
 
 <details>
 <summary>Example usage of <code>glicko2_update_period</code></summary>
 
-See [`tests/test.c`](../tests/test.c).
+> See [`tests/test.c`](../tests/test.c).
 
 </details>
