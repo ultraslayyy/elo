@@ -6,5 +6,7 @@
   "unity": "2022.3",
   "author": {
     "name": "ultraslayyy"
-  }
+  },
+  "documentationUrl": "https://github.com/ultraslayyy/elo/tree/main/docs/unity.md",
+  "license": "Apache-2.0"
 }
